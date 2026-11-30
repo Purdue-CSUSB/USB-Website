@@ -5,22 +5,23 @@ window.USB_RECRUITING = {
   enabled: true,
   title: "Now Recruiting",
   callout: "Purdue USB is recruiting new board members!",
-  blurb: "Join us at our first callout on Thursday, November 19 from 7:45 to 8:45 PM in Lawson Commons. Applications open the same day.",
+  blurb: "Applications are open and due January 22. Our next callout is in January, with the date to be announced.",
   pageUrl: "/recruiting.html",
   applyUrl: "https://usb.clubrecruiter.app/q/943upx8",  /* only shown while applications are open (see applications below) */
   applyLabel: "Apply Now",
-  next: { heading: "Callout #1", when: "Thursday, November 19 · 7:45–8:45 PM", where: "Lawson Commons", note: "Applications open the same night.", iso: "2026-11-19T19:45:00-05:00", endIso: "2026-11-19T20:45:00-05:00" },
+  /* Add iso and endIso (like the times under applications) once the date is set: it turns on "Add to calendar" and hides the card afterwards. */
+  next: { heading: "Callout #2", when: "January (date to be announced)", where: "", note: "Watch @purdueusb on Instagram for the date and location." },
   /* The hero countdown counts down to "opens", then to "closes". Times are Eastern. */
   applications: { opens: "2026-11-19T19:45:00-05:00", closes: "2027-01-22T23:59:00-05:00" },
   intro: "The Undergraduate Student Board is run by CS students, for CS students. We run CS193, host student forums and town halls, put on career panels and social events, and keep a set of resources for undergrads. Joining the board means helping make the CS experience at Purdue better.",
   steps: [
     { i: "i-people", t: "Come to a callout", d: "We hold two identical callouts. Attend at least one to have your application considered. You'll hear what USB does, meet current board members and get your questions answered." },
-    { i: "i-doc", t: "Apply", d: "Applications open November 19 and are due January 22. Be sure to attend at least one callout, or arrange a make-up with us if you can't make either." },
+    { i: "i-doc", t: "Apply", d: "Applications are open and due January 22. Be sure to attend at least one callout, or arrange a make-up with us if you can't make either." },
     { i: "i-chat", t: "Interview", d: "Selected applicants are invited to an individual interview and a group interview, plus a casual social with current board members." },
     { i: "i-mail", t: "Hear back", d: "We announce decisions once interviews wrap up." }
   ],
   timeline: [
-    { date: "Thu, Nov 19", label: "Callout #1, 7:45–8:45 PM in Lawson Commons. Applications open." },
+    { date: "Thu, Nov 19", label: "Callout #1 was held and applications opened." },
     { date: "January", label: "Callout #2 (dates to be announced)" },
     { date: "Fri, Jan 22", label: "Applications due" },
     { date: "To be announced", label: "Interviews" },
